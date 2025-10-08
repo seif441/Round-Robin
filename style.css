@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    padding: 20px;
+  }
+  .container {
+    max-width: 800px;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  label {
+    display: block;
+    margin-top: 10px;
+  }
+  input {
+    margin-left: 10px;
+  }
+  button {
+    margin-top: 15px;
+    padding: 10px 20px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  th, td {
+    padding: 8px;
+    text-align: center;
+    border: 1px solid #ccc;
+  }
+  .gantt {
+    display: flex;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  .gantt-block {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #4285f4;
+    color: white;
+    margin: 2px;
+    padding: 10px;
+    border-radius: 4px;
+    text-align: center;
+    min-width: 40px;
+  }
+  .time-labels {
+    display: flex;
+    justify-content: space-between;
+  }
+  
